@@ -1,0 +1,259 @@
+{
+ "recalibration": {
+  "vit_b_16": {
+   "per_seed": [
+    {
+     "seed": 42,
+     "T": 10.6388,
+     "ece_before": 0.2006,
+     "ece_after": 0.0506,
+     "nll_before": 2.5066,
+     "nll_after": 1.631,
+     "conf_before": 0.4818,
+     "conf_after": 0.2309,
+     "acc": 0.2816
+    },
+    {
+     "seed": 43,
+     "T": 9.7808,
+     "ece_before": 0.2947,
+     "ece_after": 0.0743,
+     "nll_before": 2.6371,
+     "nll_after": 1.6293,
+     "conf_before": 0.5796,
+     "conf_after": 0.2425,
+     "acc": 0.301
+    },
+    {
+     "seed": 44,
+     "T": 6.7444,
+     "ece_before": 0.3102,
+     "ece_after": 0.0731,
+     "nll_before": 2.5164,
+     "nll_after": 1.6263,
+     "conf_before": 0.6347,
+     "conf_after": 0.2667,
+     "acc": 0.3398
+    }
+   ],
+   "mean": {
+    "T": 9.0547,
+    "ece_before": 0.2685,
+    "ece_after": 0.066,
+    "nll_before": 2.5534,
+    "nll_after": 1.6289,
+    "conf_before": 0.5653,
+    "conf_after": 0.2467,
+    "acc": 0.3074
+   },
+   "sd": {
+    "T": 2.0462,
+    "ece_before": 0.0593,
+    "ece_after": 0.0133,
+    "nll_before": 0.0727,
+    "nll_after": 0.0024,
+    "conf_before": 0.0774,
+    "conf_after": 0.0183,
+    "acc": 0.0297
+   }
+  },
+  "swin_t": {
+   "per_seed": [
+    {
+     "seed": 42,
+     "T": 2.5668,
+     "ece_before": 0.2997,
+     "ece_after": 0.1378,
+     "nll_before": 1.8373,
+     "nll_after": 1.2286,
+     "conf_before": 0.8082,
+     "conf_after": 0.5655,
+     "acc": 0.5534
+    },
+    {
+     "seed": 43,
+     "T": 2.4571,
+     "ece_before": 0.3549,
+     "ece_after": 0.161,
+     "nll_before": 1.8791,
+     "nll_after": 1.2841,
+     "conf_before": 0.8092,
+     "conf_after": 0.556,
+     "acc": 0.4757
+    },
+    {
+     "seed": 44,
+     "T": 1.5366,
+     "ece_before": 0.1518,
+     "ece_after": 0.0674,
+     "nll_before": 1.3615,
+     "nll_after": 1.2303,
+     "conf_before": 0.647,
+     "conf_after": 0.544,
+     "acc": 0.4951
+    }
+   ],
+   "mean": {
+    "T": 2.1868,
+    "ece_before": 0.2688,
+    "ece_after": 0.1221,
+    "nll_before": 1.6927,
+    "nll_after": 1.2477,
+    "conf_before": 0.7548,
+    "conf_after": 0.5551,
+    "acc": 0.5081
+   },
+   "sd": {
+    "T": 0.5658,
+    "ece_before": 0.105,
+    "ece_after": 0.0487,
+    "nll_before": 0.2875,
+    "nll_after": 0.0316,
+    "conf_before": 0.0934,
+    "conf_after": 0.0108,
+    "acc": 0.0404
+   }
+  },
+  "hybrid_vit_swin": {
+   "per_seed": [
+    {
+     "seed": 42,
+     "T": 2.6526,
+     "ece_before": 0.433,
+     "ece_after": 0.1582,
+     "nll_before": 2.1508,
+     "nll_after": 1.4123,
+     "conf_before": 0.7825,
+     "conf_after": 0.5007,
+     "acc": 0.3495
+    },
+    {
+     "seed": 43,
+     "T": 2.2329,
+     "ece_before": 0.3175,
+     "ece_after": 0.1523,
+     "nll_before": 1.7422,
+     "nll_after": 1.2831,
+     "conf_before": 0.7641,
+     "conf_after": 0.5428,
+     "acc": 0.4466
+    },
+    {
+     "seed": 44,
+     "T": 2.2566,
+     "ece_before": 0.3916,
+     "ece_after": 0.191,
+     "nll_before": 1.9965,
+     "nll_after": 1.4346,
+     "conf_before": 0.7314,
+     "conf_after": 0.5045,
+     "acc": 0.3398
+    }
+   ],
+   "mean": {
+    "T": 2.3807,
+    "ece_before": 0.3807,
+    "ece_after": 0.1672,
+    "nll_before": 1.9632,
+    "nll_after": 1.3767,
+    "conf_before": 0.7593,
+    "conf_after": 0.516,
+    "acc": 0.3786
+   },
+   "sd": {
+    "T": 0.2358,
+    "ece_before": 0.0585,
+    "ece_after": 0.0208,
+    "nll_before": 0.2063,
+    "nll_after": 0.0818,
+    "conf_before": 0.0259,
+    "conf_after": 0.0233,
+    "acc": 0.0591
+   }
+  }
+ },
+ "check_ece": {
+  "vit_b_16": {
+   "aptos": [
+    0.0483,
+    0.0305,
+    0.0306
+   ],
+   "idrid": [
+    0.1452,
+    0.2532,
+    0.2808
+   ]
+  },
+  "swin_t": {
+   "aptos": [
+    0.0424,
+    0.0354,
+    0.0452
+   ],
+   "idrid": [
+    0.2615,
+    0.2933,
+    0.1253
+   ]
+  },
+  "hybrid_vit_swin": {
+   "aptos": [
+    0.0304,
+    0.0417,
+    0.0355
+   ],
+   "idrid": [
+    0.3667,
+    0.2696,
+    0.2811
+   ]
+  }
+ },
+ "idrid_recall": {
+  "vit_b_16": [
+   0.151,
+   0.0,
+   0.827,
+   0.014,
+   0.194
+  ],
+  "swin_t": [
+   0.798,
+   0.24,
+   0.637,
+   0.201,
+   0.21
+  ],
+  "hybrid_vit_swin": [
+   0.554,
+   0.587,
+   0.673,
+   0.158,
+   0.124
+  ]
+ },
+ "idrid_pred_share": {
+  "vit_b_16": [
+   0.093,
+   0.019,
+   0.815,
+   0.028,
+   0.045
+  ],
+  "swin_t": [
+   0.346,
+   0.139,
+   0.406,
+   0.069,
+   0.041
+  ],
+  "hybrid_vit_swin": [
+   0.214,
+   0.255,
+   0.447,
+   0.063,
+   0.021
+  ]
+ }
+}
